@@ -2,8 +2,8 @@ const ExcelJS = require("exceljs");
 const path = require("path");
 const fs = require("fs");
 
-const TEMP_DIR = path.join(__dirname, "../../temp");
-if (!fs.existsSync(TEMP_DIR)) fs.mkdirSync(TEMP_DIR, { recursive: true });
+const TEMP_DIR = "/tmp";
+if (!fs.existsSync(TEMP_DIR) && TEMP_DIR !== "/tmp") fs.mkdirSync(TEMP_DIR, { recursive: true });
 
 async function generateExcel(articles, conferenceUrl) {
   const workbook = new ExcelJS.Workbook();
