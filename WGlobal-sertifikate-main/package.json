@@ -1,0 +1,30 @@
+{
+  "name": "combined-bot",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.6",
+    "cheerio": "^1.2.0",
+    "dotenv": "^16.6.1",
+    "exceljs": "^4.4.0",
+    "express": "^5.2.1",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^3.11.174",
+    "puppeteer": "^24.40.0",
+    "puppeteer-core": "^24.40.0",
+    "@sparticuz/chromium": "^123.0.0",
+    "telegraf": "^4.16.3"
+  },
+  "browser": {},
+  "imports": {},
+  "overrides": {
+    "canvas": "npm:@napi-rs/canvas"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}

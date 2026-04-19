@@ -1,0 +1,2 @@
+# WGlobalCertificatesandExcelResults
+# WGlobal-sertifikate
